@@ -1,0 +1,10 @@
+com\gofood\model\User.class
+com\gofood\auth\JwtAuthFilter.class
+com\gofood\controller\AuthController.class
+com\gofood\auth\JwtUtil.class
+com\gofood\GoFoodApplication.class
+com\gofood\repo\UserRepository.class
+com\gofood\config\SecurityConfig.class
+com\gofood\model\Item.class
+com\gofood\repo\ItemRepository.class
+com\gofood\controller\PublicController.class
